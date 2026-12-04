@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0746-min-cost-climbing-stairs) |
 | [0905-sort-array-by-parity](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0905-sort-array-by-parity) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/1480-running-sum-of-1d-array) |
 | [1652-defuse-the-bomb](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/1652-defuse-the-bomb) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0905-sort-array-by-parity](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0905-sort-array-by-parity) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Math
 |  |
 | ------- |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0844-backspace-string-compare) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/2073-time-needed-to-buy-tickets) |
 | [2390-removing-stars-from-a-string](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/2390-removing-stars-from-a-string) |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0387-first-unique-character-in-a-string) |
 | [0933-number-of-recent-calls](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0933-number-of-recent-calls) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/gautamsingh863095-cell/LeetCode-question/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
